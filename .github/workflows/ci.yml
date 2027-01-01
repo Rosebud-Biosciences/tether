@@ -105,7 +105,7 @@ jobs:
         # so authenticate with the job's OIDC token rather than a stored
         # CODECOV_TOKEN. A failed upload fails the leg: a silently missing
         # report is how the badge stayed blank through every alpha.
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coverage.xml
           flags: py${{ matrix.python-version }}
@@ -182,7 +182,7 @@ jobs:
       - name: Upload coverage
         # The branches that run only with the scanner loaded are measured
         # here; Codecov merges this report with the `test` legs'.
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coverage.xml
           flags: native-${{ runner.os }}
